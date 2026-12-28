@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+  <title>Privacy policy | LONDON 2027</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html">LONDON 2027</a>
+      <nav aria-label="Main navigation"><a href="privacy.html" aria-current="page">Privacy policy</a></nav>
+    </div>
+  </header>
+  <main class="wrap policy">
+    <h1>Privacy policy</h1>
+    <p class="muted">Last updated: 28 December 2026</p>
+    <p>LONDON 2027 is a private correspondence management project. This policy explains how the application handles data obtained through authorised Google services and how the public information website operates.</p>
+
+    <h2>1. Information accessed</h2>
+    <p>With the account holder's authorisation, the application may access Gmail messages and associated metadata, such as sender and recipient addresses, subjects, correspondence content, message identifiers, timestamps and delivery notices. It may read and update authorised Google Sheets containing contact details, drafts, correspondence history and status records. The actual access available depends on the permissions granted by the account holder.</p>
+
+    <h2>2. Purpose and use</h2>
+    <p>Data is used to organise relocation-related enquiries, prevent duplicate correspondence, identify replies and delivery failures, maintain records, and send individually approved messages. Drafts are subject to operator review. Access is not provided to the general public; the application is intended for the operator's own authorised accounts.</p>
+
+    <h2>3. Storage and protection</h2>
+    <p>Records may be stored in the operator's private, access-controlled application environment and authorised Google Sheets, including message metadata, drafts, reviewed excerpts, classifications and correspondence status. Workflow execution records can also retain inputs and outputs, which may include original email content and personal data. OAuth credentials and tokens are intended to remain in private credential storage, separate from this public website. Access is restricted to authorised use, and reasonable safeguards are used to protect data from unauthorised disclosure or access.</p>
+
+    <h2>4. Sharing and third-party processing</h2>
+    <p>Google services and the private hosting infrastructure process information as necessary to provide the application. Recipient domains may be submitted to a Google DNS service to check email routing. Approved emails are disclosed to their intended recipients. Information may also be disclosed where required by applicable law or necessary for security purposes, as permitted by Google's policies.</p>
+    <p>The application uses Google Gemini API to classify selected incoming messages and assist with drafting correspondence. For reply classification, it removes quoted history and common signatures where detected, masks recognised contact details and other identifiers, and flags certain sensitive content. The resulting excerpt is limited in length and must match a manually approved review record before it is sent to Gemini. Automated redaction is not guaranteed to remove every identifying or sensitive detail; excerpts must be reviewed before approval.</p>
+    <p>For requested reply drafting, the AI service receives the selected category, a limited summary and a suggested action derived from the previously reviewed correspondence. Recognised email addresses, web links and long numbers in those fields are masked before the request. The application requires an explicit draft request and checks that the records match before generating a draft. It does not send the resulting reply automatically.</p>
+    <p>For outreach drafting, the AI service processes operator-provided applicant information, such as relocation circumstances, professional background and preferences, to prepare individual messages. Relevant organisation context may be included in the drafting prompt. The application stores generated drafts and classification results for review. AI-generated content is not itself authorisation to send a message.</p>
+    <p>The project does not use Google-derived data for advertising, sale or general-purpose model training. AI processing of Google-derived data is permitted only for the disclosed correspondence features, with the account holder's consent, and subject to applicable Google data-use restrictions. Google handles AI requests and responses under the <a href="https://ai.google.dev/gemini-api/terms">Gemini API Additional Terms</a>, which describe its processing and retention practices. The project must not submit data under terms that permit prohibited model training or other prohibited uses.</p>
+
+    <p>Telegram is used for delivering notifications to the operator. Priority notifications may contain the organisation name, reply category and priority; routine reports contain dates and aggregate correspondence and queue counts. These notification templates do not include original email bodies, recipient email addresses or AI-generated drafts. Telegram processes notifications under its <a href="https://telegram.org/privacy">privacy policy</a>, and notification history is stored separately from the application.</p>
+
+    <h2>5. Retention and deletion</h2>
+    <p>Routine completed workflow execution records are configured for automatic pruning after approximately three days, and may be removed earlier when the retained history exceeds its configured capacity. Deletion operates on a periodic schedule; active, waiting or annotated executions and separate retained records may be excluded. This does not automatically delete records in Google Sheets or the original mailbox.</p>
+    <p>Records should be retained only for as long as needed for the correspondence, follow-up, operational security and applicable legal obligations. The operator can review, export and delete application-held records, including relevant spreadsheet entries and operational records, subject to necessary legal retention. Copies held by email recipients or in Google accounts are managed separately.</p>
+    <p>Google account access can be revoked through <a href="https://myaccount.google.com/connections">Google Account connections</a>. Revocation stops future authorised API access but does not automatically delete existing copies; a separate deletion request may be made as described below.</p>
+
+    <h2>6. Google data policy</h2>
+    <p>Use of information obtained through Google APIs must adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a> and its Limited Use requirements, including the applicable <a href="https://developers.google.com/workspace/workspace-api-user-data-developer-policy">Google Workspace user data requirements</a>.</p>
+
+    <h2>7. This website</h2>
+    <p>This public website contains informational pages only. It has no forms, sign-in, analytics scripts, advertising or application cookies. GitHub Pages provides hosting and may log visitor IP addresses for security. See the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub General Privacy Statement</a> for details about its processing.</p>
+
+    <h2>8. Privacy requests</h2>
+    <p>To request access, correction, export or deletion of application-held information, or to raise a privacy concern, contact the project using the support contact shown on the Google OAuth consent screen. Recipients of project correspondence may also send a privacy request by replying to that correspondence. Do not send passwords, OAuth credentials or other secrets in a request.</p>
+
+    <h2>9. Changes</h2>
+    <p>Material changes to data handling will be reflected in this policy. Where required, users will be notified and new consent obtained before new processing begins.</p>
+  </main>
+  <footer class="wrap footer">
+    <span>LONDON 2027</span>
+    <a href="index.html">Home</a>
+  </footer>
+</body>
+</html>
